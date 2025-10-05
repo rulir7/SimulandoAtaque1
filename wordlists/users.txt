@@ -1,0 +1,6 @@
+admin
+administrator
+ftp
+user
+guest
+msfadmin

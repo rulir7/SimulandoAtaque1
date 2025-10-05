@@ -1,0 +1,6 @@
+# Medusa v.2.3 (2025-10-05 18:10:30)
+# medusa -h 192.168.16.128 -M smbnt -U users.txt -P pass.txt -t 6 -O /home/kali/scans/medusa_smb.txt -v 2 
+# Medusa has finished (2025-10-05 18:10:30).
+# Medusa v.2.3 (2025-10-05 18:10:55)
+# medusa -h 192.168.16.128 -M smbnt -U users.txt -P pass.txt -t 6 -O /home/kali/scans/medusa_smb.txt -v 2 
+# Medusa has finished (2025-10-05 18:10:55).
